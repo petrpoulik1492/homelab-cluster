@@ -119,8 +119,8 @@
   h1 {
     font-family: 'Syne', sans-serif;
     font-weight: 800;
-    font-size: clamp(3.5rem, 10vw, 8rem);
-    line-height: 0.95;
+    font-size: clamp(2rem, 8vw, 3.5rem);
+    line-height: 1.05;
     color: var(--heading);
     letter-spacing: -0.03em;
     position: relative;
@@ -658,7 +658,7 @@
   <h1>
     Containers,<br/>
     <em>kernels &amp;</em><br/>
-    coffee.
+    green tea.
   </h1>
 
   <p class="hero-sub">
@@ -694,8 +694,8 @@
         Working toward the CKA and a DevOps role.
       </p>
       <p>
-        Daily driver: Arch Linux + Sway. Proud hamster dad (Lily). 
-        Bitcoin enjoyer. Fallout fan.
+        Daily driver: Arch Linux + Sway. Proud dad of 4-years old. Married way above myself.
+        Bitcoin enjoyer. Tech books addict. AI enthusiast.
       </p>
     </div>
 
@@ -745,8 +745,8 @@
         <div class="t-title">CKA Certification</div>
         <div class="t-company">Self-directed · Homelab</div>
         <div class="t-body">
-          Building a k3s cluster managed with Flux GitOps. Deploying real apps — 
-          Audiobookshelf, Mealie, Homarr — learning through real breakage. 
+          Building a k3s cluster managed with Flux GitOps. Deploying real apps like 
+          Audiobookshelf, Mealie, Homarr, Blogs. I am simply learning through real breakage. 
           Studying Kubernetes internals for the CKA exam.
         </div>
       </div>
@@ -826,7 +826,7 @@
 
       <div class="post-card">
         <div class="post-tag">Linux</div>
-        <div class="post-title">One year on Arch Linux with Sway as my only desktop</div>
+        <div class="post-title"> Half of the year on Arch Linux with Sway as my only desktop</div>
         <div class="post-excerpt">
           No GNOME, no KDE. Just Sway, a config file, and occasional frustration 
           with PipeWire audio. Would I go back? Absolutely not.
@@ -864,6 +864,34 @@
         </div>
       </div>
 
+      <div class="post-card">
+        <div class="post-tag">What is API</div>
+        <div class="post-title">An API (Application Programming Interface) is a standardized way for software systems to communicate.</div>
+        <div class="post-excerpt">
+	  One system requests data or an action, and another system responds, without exposing its internal workings. APIs are fundamental to modern software because they allow applications, services, and platforms to work together reliably and at scale.
+          APIs make it possible to connect independent systems, reuse existing functionality instead of rebuilding it, and grow complex platforms without tightly coupling all components. Most everyday digital experiences rely on APIs, even if users never see them directly.
+	  <br></br>
+	  <h3>REST APIs in Brief</h3>
+          REST is one of the most common ways APIs are built for the web. It uses familiar internet concepts such as URLs and HTTP requests. Each piece of data is treated as a resource and is accessed using standard actions like retrieving data, creating new entries, 
+	  updating existing ones, or deleting them. Each request is handled independently, and data is typically exchanged in a readable format like JSON. REST is widely adopted because it is lightweight, predictable, and works well over the internet.
+          <br></br>
+	  <h3>APIs in Kubernetes</h3>
+          Kubernetes is entirely API‑driven. Every object in a Kubernetes cluster, such as Pods, Nodes, Deployments, and Services, exists as data exposed through the Kubernetes API. Whether commands come from administrators, automation tools, or applications, all interactions go through this API.
+	  <br></br>
+	  <h3>Control Plane and Information Flow</h3>
+          The Control Plane is the decision‑making core of Kubernetes, and it operates through continuous use of the API. The API server acts as the main entry point and validates every request. The desired state of the cluster is stored in a shared data store, 
+	  while controllers and schedulers constantly observe the API to detect changes. When a request is made, the desired state is recorded, and the Control Plane components distribute this information throughout the infrastructure. Each component reacts to changes it observes
+	  and takes action to make the real system match the requested state. This constant feedback loop is how Kubernetes maintains reliability and consistency across many machines. In simple terms, Kubernetes is a system where the entire platform communicates through an API, 
+	  and the Control Plane ensures that the cluster continuously moves toward the state defined through that API.
+        </div>
+        <div class="post-footer">
+          <span class="post-date">2025-02-05</span>
+          <div class="post-arrow">→</div>
+        </div>
+      </div>
+
+
+
     </div>
   </section>
 
@@ -872,13 +900,15 @@
     <div class="cta-box">
       <h2>Let's talk tech.</h2>
       <p>
-        Open to DevOps / Junior Kubernetes roles. Also just happy to geek out 
-        about clusters, Linux, or Bitcoin over coffee.
+        Open to DevOps or Junior Linux Sysadmin role. And if you ever want 
+	to nerd out about Kubernetes, Linux, Bitcoin, or whatever rabbit hole 
+	I fell into this week. I'm in.  
       </p>
       <div class="cta-links">
         <a href="https://github.com/petrpoulik1492" class="btn btn-primary" target="_blank">GitHub</a>
-        <a href="https://linkedin.com" class="btn btn-ghost" target="_blank">LinkedIn</a>
-        <a href="mailto:you@email.com" class="btn btn-ghost">Email</a>
+        <a href="https://linkedin.com/in/petr-poulik-3158a01bb" class="btn btn-ghost" target="_blank">LinkedIn</a>
+        <a href="https://x.com/PetrPoulik1492" class="btn btn-ghost" target="_blank">X</a>
+        <a href="mailto:p.poulik@seznam.cz" class="btn btn-ghost">Email</a>
       </div>
     </div>
   </section>
@@ -913,6 +943,7 @@
 
   entries.forEach(e => observer.observe(e));
 </script>
+<script data-goatcounter="https://petrpoulik1492.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 
 </body>
 </html>
