@@ -55,7 +55,7 @@ spec:
       terminationGracePeriodSeconds: 30
       containers:
         - name: podinfo
-          image: "ghcr.io/stefanprodan/podinfo:6.11.2"
+          image: "ghcr.io/stefanprodan/podinfo:6.17.0"
           imagePullPolicy: IfNotPresent
           command:
             - ./podinfo
@@ -193,7 +193,7 @@ metadata:
 spec:
   containers:
     - name: curl
-      image: curlimages/curl:8.20.0
+      image: curlimages/curl:8.23.0
       command:
         - sh
         - -c
