@@ -30,4 +30,4 @@ spec:
           kind: PrometheusRule
   values:
     grafana:
-      adminPassword: indigo
+      adminPassword: indigo1492 
