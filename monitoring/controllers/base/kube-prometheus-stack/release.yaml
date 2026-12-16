@@ -28,6 +28,7 @@ spec:
       - paths: ["/metadata/annotations/prometheus-operator-validated"]
         target:
           kind: PrometheusRule
-  values:
-    grafana:
-      adminPassword: indigo1492 
+  valuesFrom:
+   - kind: Secret
+     name: kube-prometheus-stack-values
+     valuesKey: values.yaml
