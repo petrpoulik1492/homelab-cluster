@@ -30,7 +30,7 @@
 #              service:
 #                name: kube-prometheus-stack-grafana
 #                port:
-#                  number: 80i
+#                  number: 80
 #
 apiVersion: networking.k8s.io/v1
 kind: Ingress
@@ -42,7 +42,7 @@ metadata:
 spec:
   ingressClassName: traefik
   rules:
-    - host: grafana.domain.com
+    - host: grafana.petrpoulik1492.com
       http:
         paths:
           - path: /
