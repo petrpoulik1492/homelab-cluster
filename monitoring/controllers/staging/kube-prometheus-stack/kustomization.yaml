@@ -3,6 +3,4 @@ kind: Kustomization
 namespace: monitoring
 resources:
   - ../../base/kube-prometheus-stack/
-  - ingress.yaml
   - values.yaml
-  - middleware.yaml
