@@ -1,15 +1,19 @@
 apiVersion: networking.k8s.io/v1
 kind: Ingress
 metadata:
-  name: grafana 
+  name: grafana
   namespace: monitoring
+  annotations:
+    traefik.ingress.kubernetes.io/router.middlewares: monitoring-grafana-internal@kubernetescrd
 spec:
   ingressClassName: traefik
   rules:
     - host: grafana.petrpoulik1492.com
       http:
         paths:
-          - backend:
+          - path: /
+            pathType: Prefix
+            backend:
               service:
                 name: kube-prometheus-stack-grafana
                 port:
