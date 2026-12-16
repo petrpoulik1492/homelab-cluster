@@ -5,3 +5,4 @@ resources:
   - ../../base/kube-prometheus-stack/
   - ingress.yaml
   - values.yaml
+  - middleware.yaml
