@@ -1,15 +1,33 @@
-apiVersion: traefik.io/v1alpha1
-kind: IngressRoute
+#apiVersion: traefik.io/v1alpha1
+#kind: IngressRoute
+#metadata:
+#  name: kube-prometheus-stack 
+#  namespace: monitoring
+#spec:
+#  entryPoints:
+#    - web
+#  routes:
+#    - match: Host(`grafana.petrpoulik1492.com`)
+#      kind: Rule
+#      services:
+#        - name: kube-prometheus-stack 
+#          port: 3000 
+
+apiVersion: networking.k8s.io/v1
+kind: Ingress
 metadata:
-  name: kube-prometheus-stack 
+  name: grafana
   namespace: monitoring
 spec:
-  entryPoints:
-    - web
-  routes:
-    - match: Host(`grafana.petrpoulik1492.com`)
-      kind: Rule
-      services:
-        - name: kube-prometheus-stack 
-          port: 3000 
-
+  ingressClassName: traefik
+  rules:
+    - host: grafana.petrpoulik1492.com
+      http:
+        paths:
+          - path: /
+            pathType: Prefix
+            backend:
+              service:
+                name: kube-prometheus-stack-grafana
+                port:
+                  number: 80
