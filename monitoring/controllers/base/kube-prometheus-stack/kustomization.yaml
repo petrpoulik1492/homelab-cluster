@@ -6,3 +6,4 @@ resources:
   - release.yaml
   - service.yaml
   - values.yaml
+  - ingress.yaml
