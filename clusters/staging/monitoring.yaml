@@ -34,7 +34,7 @@ spec:
   sourceRef: 
     kind: GitRepository
     name: flux-system
-  path: ./monitoring/configs/staging
+  path: ./monitoring/configs/kube-prometheus-stack/staging
   prune: true
   decryption:
    provider: sops
