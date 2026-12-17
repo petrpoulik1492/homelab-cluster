@@ -6,7 +6,7 @@ metadata:
 spec:
   ingressClassName: traefik
   rules:
-    - host: grafana.petrpoulik1492.com
+    - hosts: grafana.petrpoulik1492.com
       http:
         paths:
           - path: /
@@ -15,4 +15,8 @@ spec:
               service:
                 name: kube-prometheus-stack-grafana
                 port:
-                  number: 80 
+                  number: 80
+     - tls:
+        - secretName: grafana-tls-secret
+          hosts:
+            - grafana.petrpoulik1492.com       
