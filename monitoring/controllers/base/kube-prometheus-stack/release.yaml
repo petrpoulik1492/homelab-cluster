@@ -32,3 +32,16 @@ spec:
    - kind: Secret
      name: kube-prometheus-stack-values
      valuesKey: values.yaml
+  values:
+    grafana:
+      ingress:
+        enabled: true
+        ingressClassName: traefik
+        hosts:
+          - grafana.petrpoulik1492.com
+        path: /
+        pathType: Prefix
+        tls:
+          - secretName: grafana-tls-secret
+            hosts:
+              - grafana.petrpoulik1492.com

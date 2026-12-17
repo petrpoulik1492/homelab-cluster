@@ -16,7 +16,3 @@ spec:
                 name: kube-prometheus-stack-grafana
                 port:
                   number: 80
-     - tls:
-        - secretName: grafana-tls-secret
-          hosts:
-            - grafana.petrpoulik1492.com       
