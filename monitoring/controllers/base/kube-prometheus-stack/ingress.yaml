@@ -1,12 +1,23 @@
-ingress:
-  enabled: true
-  ingressClassName: traefik
+apiVersion: networking.k8s.io/v1
+kind: Ingress
+metadata:
+  name: grafana
+  namespace: monitoring
   annotations:
     cert-manager.io/cluster-issuer: letsencrypt-production
-  hosts:
-    - grafana.petrpoulik1492.com
-  path: /
-  pathType: Prefix
+spec:
+  ingressClassName: traefik
+  rules:
+    - host: grafana.petrpoulik1492.com
+      http:
+        paths:
+          - path: /
+            pathType: Prefix
+            backend:
+              service:
+                name: kube-prometheus-stack-grafana
+                port:
+                  number: 80
   tls:
     - secretName: grafana-letsencrypt-tls
       hosts:
