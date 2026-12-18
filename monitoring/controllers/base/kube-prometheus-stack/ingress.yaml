@@ -1,0 +1,13 @@
+ingress:
+  enabled: true
+  ingressClassName: traefik
+  annotations:
+    cert-manager.io/cluster-issuer: letsencrypt-production
+  hosts:
+    - grafana.petrpoulik1492.com
+  path: /
+  pathType: Prefix
+  tls:
+    - secretName: grafana-letsencrypt-tls
+      hosts:
+        - grafana.petrpoulik1492.com

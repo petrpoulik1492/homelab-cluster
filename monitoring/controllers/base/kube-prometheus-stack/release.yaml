@@ -88,15 +88,3 @@ spec:
         server:
           domain: grafana.petrpoulik1492.com
           root_url: https://grafana.petrpoulik1492.com/
-
-      ingress:
-        enabled: true
-        ingressClassName: traefik
-        hosts:
-          - grafana.petrpoulik1492.com
-        path: /
-        pathType: Prefix
-        tls:
-          - secretName: grafana-tls-secret
-            hosts:
-              - grafana.petrpoulik1492.com
