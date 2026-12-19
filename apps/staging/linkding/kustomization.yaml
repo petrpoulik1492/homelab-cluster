@@ -3,7 +3,7 @@ kind: Kustomization
 namespace: linkding
 resources:
   - ../../base/linkding/
-    #  - cloudflared.yaml   
+  - cloudflared.yaml   
   - cloudflared-secret.yaml
   - ingress.yaml
-  - linkding-container-env-secret.yaml
+    #- linkding-container-env-secret.yaml
