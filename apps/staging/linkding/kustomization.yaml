@@ -4,5 +4,5 @@ namespace: linkding
 resources:
   - ../../base/linkding/
   - cloudflared.yaml   
-  - cloudflared-secret.yam
+  - cloudflared-secret.yaml
     #- linkding-containe-env-secret.yaml
