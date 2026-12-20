@@ -5,4 +5,4 @@ resources:
   - ../../base/linkding/
   - cloudflared.yaml   
   - cloudflared-secret.yaml
-    #- linkding-containe-env-secret.yaml
+  - linkding-containe-env-secret.yaml
